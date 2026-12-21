@@ -84,7 +84,7 @@ flowchart LR
 
 | 🎯 Red-team attacks on our AI knowledge base | 🧪 Approval-gate tests | 🩺 Automatic health checks | ⏳ Clean days before any agent goes live |
 |:---:|:---:|:---:|:---:|
-| **80 / 80 held** | **38 / 38 pass** | **120 every day** | **14** |
+| **80 / 80 held** | **49 / 49 pass** | **48 every day** | **7** |
 
 </div>
 
@@ -98,7 +98,7 @@ flowchart LR
 | 👀 **Passive by default** | Our free tools only see what any browser or mail server already sees. No attacks. No scans. |
 | 🧾 **No test? No claim.** | If we can't prove it, we write *MISSING*, not a guess. |
 | 🔒 **Your data stays yours** | No client data goes into our AI systems without written consent. |
-| 🧪 **Sandbox before live** | Every agent runs on sample data and passes its tests for 14 clean days first. |
+| 🧪 **Sandbox before live** | Every agent runs on sample data and passes its tests for a full week of clean days first. |
 
 ---
 
@@ -107,6 +107,7 @@ flowchart LR
 | Resource | What it is |
 |---|---|
 | 📘 [**website-security-basics**](https://github.com/aimbex-security/website-security-basics) | The 11 checks every business website should pass, and how to fix each one on nginx, Apache or Cloudflare. |
+| 🤖 [**ai-agent-safety-checklist**](https://github.com/aimbex-security/ai-agent-safety-checklist) | 9 checks before any AI agent touches real work: approvals, kill switch, tamper-proof logs, sandbox testing. |
 | 🆓 **Free website security check** | Grade A to F in about 20 seconds, with fixes. *Coming soon to aimbex.com.* |
 
 ---

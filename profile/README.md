@@ -84,7 +84,7 @@ flowchart LR
 
 | 🎯 Red-team attacks on our AI knowledge base | 🧪 Approval-gate tests | 🩺 Automatic health checks | ⏳ Clean days before any agent goes live |
 |:---:|:---:|:---:|:---:|
-| **80 / 80 held** | **49 / 49 pass** | **48 every day** | **7** |
+| **80 / 80 held** | **49 / 49 pass** | **120+ every day** | **7** |
 
 </div>
 
